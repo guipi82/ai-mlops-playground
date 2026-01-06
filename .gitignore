@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+*.pyc
+dist/
+build/
+.poetry/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
